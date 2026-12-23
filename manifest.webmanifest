@@ -1,0 +1,22 @@
+{
+  "name": "Bis: el verbo to be",
+  "short_name": "Bis",
+  "description": "Curso interactivo del verbo to be para quien habla español, de am, is, are a have been.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1c1320",
+  "theme_color": "#1c1320",
+  "categories": ["education"],
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Practicar", "url": "./#practicar" },
+    { "name": "Escenas", "url": "./#escenas" },
+    { "name": "Gramática", "url": "./#gramatica" }
+  ]
+}
