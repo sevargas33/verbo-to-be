@@ -10,8 +10,8 @@ Funciona en el ordenador y en el móvil, sin crear una cuenta. Después de la pr
 
 ## Qué incluye
 
-- 8 actos con 32 escenas y 786 ejercicios que explican cada error.
-- Repaso espaciado, dictado, pronunciación, contrarreloj y práctica de los fallos que más repites.
+- 8 actos con 32 escenas y 386 ejercicios que explican cada error.
+- Repaso espaciado, dictado, pronunciación, contrarreloj, frases nuevas a la carta y práctica de los fallos que más repites.
 - 8 diálogos con varios caminos y un misterio que se resuelve preguntando en inglés.
 - Gramática con conjugador, prueba de nivel y examen final con constancia.
 
